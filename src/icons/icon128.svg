@@ -1,0 +1,24 @@
+
+    <svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+        </linearGradient>
+      </defs>
+      
+      <circle cx="64" cy="64" r="62" fill="url(#gradient)" stroke="#fff" stroke-width="2"/>
+      
+      <rect x="25.6" y="32" width="76.8" height="64" rx="6.4" fill="#fff" opacity="0.9"/>
+      
+      <rect x="32" y="38.4" width="64" height="51.2" rx="2.56" fill="none" stroke="#667eea" stroke-width="4"/>
+      
+      <line x1="38.4" y1="51.2" x2="89.6" y2="51.2" stroke="#667eea" stroke-width="4" stroke-linecap="round"/>
+      <line x1="38.4" y1="57.6" x2="83.2" y2="57.6" stroke="#667eea" stroke-width="4" stroke-linecap="round"/>
+      <line x1="38.4" y1="64" x2="76.8" y2="64" stroke="#667eea" stroke-width="4" stroke-linecap="round"/>
+      
+      <circle cx="51.2" cy="89.6" r="10.24" fill="none" stroke="#fff" stroke-width="4"/>
+      <circle cx="76.8" cy="89.6" r="10.24" fill="none" stroke="#fff" stroke-width="4"/>
+      <line x1="61.44" y1="89.6" x2="66.56" y2="89.6" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+  

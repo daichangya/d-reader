@@ -1,0 +1,24 @@
+
+    <svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+        </linearGradient>
+      </defs>
+      
+      <circle cx="24" cy="24" r="22" fill="url(#gradient)" stroke="#fff" stroke-width="2"/>
+      
+      <rect x="9.600000000000001" y="12" width="28.799999999999997" height="24" rx="2.4000000000000004" fill="#fff" opacity="0.9"/>
+      
+      <rect x="12" y="14.399999999999999" width="24" height="19.200000000000003" rx="0.96" fill="none" stroke="#667eea" stroke-width="1.5"/>
+      
+      <line x1="14.399999999999999" y1="19.200000000000003" x2="33.599999999999994" y2="19.200000000000003" stroke="#667eea" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="14.399999999999999" y1="21.6" x2="31.200000000000003" y2="21.6" stroke="#667eea" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="14.399999999999999" y1="24" x2="28.799999999999997" y2="24" stroke="#667eea" stroke-width="1.5" stroke-linecap="round"/>
+      
+      <circle cx="19.200000000000003" cy="33.599999999999994" r="3.84" fill="none" stroke="#fff" stroke-width="1.5"/>
+      <circle cx="28.799999999999997" cy="33.599999999999994" r="3.84" fill="none" stroke="#fff" stroke-width="1.5"/>
+      <line x1="23.04" y1="33.599999999999994" x2="24.96" y2="33.599999999999994" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+  
